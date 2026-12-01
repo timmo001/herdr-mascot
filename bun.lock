@@ -7,7 +7,7 @@
       "dependencies": {
         "@effect/platform-node": "4.1.7",
         "@resvg/resvg-js": "2.6.2",
-        "@timmo001/effect-herdr": "0.9.0-timmo001.6",
+        "@timmo001/effect-herdr": "0.9.500-timmo001.0",
         "effect": "4.1.7",
         "proper-lockfile": "4.1.2",
         "saxes": "6.0.0",
@@ -141,7 +141,7 @@
 
     "@resvg/resvg-js-win32-x64-msvc": ["@resvg/resvg-js-win32-x64-msvc@2.6.2", "", { "os": "win32", "cpu": "x64" }, "sha512-ZXtYhtUr5SSaBrUDq7DiyjOFJqBVL/dOBN7N/qmi/pO0IgiWW/f/ue3nbvu9joWE5aAKDoIzy/CxsY0suwGosQ=="],
 
-    "@timmo001/effect-herdr": ["@timmo001/effect-herdr@0.9.0-timmo001.6", "", { "dependencies": { "@effect/platform-node-shared": "4.1.2", "ajv": "8.20.0" }, "peerDependencies": { "effect": "^4.1.2" } }, "sha512-wr/s+cE+ozCCg+/zjllyO1rolBfLnLu6YweiQina2V1F1ZzkxTwyOIHDpnX+nfMkMmBZpeKD/SAiopXhLnp+6g=="],
+    "@timmo001/effect-herdr": ["@timmo001/effect-herdr@0.9.500-timmo001.0", "", { "dependencies": { "@effect/platform-node-shared": "4.1.7", "ajv": "8.20.0" }, "peerDependencies": { "effect": "^4.1.7" } }, "sha512-p8qDNvYj8si05ijW49+oqQgwlbvJ1T1Axl/SEvjdBp3JmJP3GmSNMU3t6ThzdiKM/aFWzeed7DeKUj7jznCZuA=="],
 
     "@timmo001/oxlint-rules": ["@timmo001/oxlint-rules@0.7.1", "", { "peerDependencies": { "@oxlint/plugins": "^1.91.0", "oxlint": "^1.91.0" }, "bin": { "oxlint-rules": "dist/cli.js" } }, "sha512-d4ZmZ03tWs4l0AKhrDWOaKayLC56HH0EtmhFb2GGMD1kOxN7Nkzo3p1wSNJFpJ06O9rj8TF7VJThYdpmTprxLg=="],
 
